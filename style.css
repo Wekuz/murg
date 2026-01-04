@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+}
+
+.searchOverlay {
+    height: 100%;
+    width: 100%;
+    display: none;
+    position: fixed;
+    z-index: 5000;
+    top: 0;
+    left: 0;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0, 0.9);
+}
+
+.searchOverlay-content {
+  position: relative;
+  top: 30%;
+  width: 100%;
+  text-align: center;
+  margin: auto;
+}
+
+.searchOverlay .searchClose {
+  position: absolute;
+  top: 20px;
+  right: 45px;
+  font-size: 60px;
+  cursor: pointer;
+  color: white;
+}
+
+.searchOverlay .searchClose:hover {
+  color: #ccc;
+}
+
+.searchOverlay input[type=text] {
+  padding: 15px;
+  font-size: 17px;
+  border: none;
+  float: center;
+  width: 30%;
+  background: white;
+}
+
+.navbar {  
+    display: flex;
+    color: rgba(255, 255, 255, 0.85);
+    background-color: #15154B;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+
+.container {
+    display: flex;
+    max-width: 1380px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+}
+
+.navbar * {
+    padding: 0 0.5rem;
+}
+
+.navbar li {
+    list-style: none;
+}
+
+.logo {
+    height: 60px;
+    width: 140px;
+    vertical-align: middle;
+}
+
+.navbar-search {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.375rem;
+    padding: 0.125rem;
+}
+
+.navbar-search-icon {
+    display: inline-block;
+    width: 2.25rem;
+    height: 2.25rem;
+    vertical-align: middle;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='rgba(255, 255, 255, 0.85)'%3E%3Cpath d='M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z'/%3E%3C/svg%3E");
+    background-origin: content-box;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+}
+
+.search-icon {
+    height: 30;
+    color: white;
+    margin-left: auto;
+}
+
+.search-icon path {
+    fill: rgba(255, 255, 255, 0.85);
+}

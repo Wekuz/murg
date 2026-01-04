@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <div id="searchOverlay" class="searchOverlay">
+            <span class="searchClose" onclick="closeSearch()" title="Sule otsing">×</span>
+            <div class="searchOverlay-content">
+                <form method=get action="https://murg.ee/otsing" value="" target="_blank">
+                    <input id="searchInput" type="text" placeholder="otsi" name="otsi_api" onblur="closeSearch()">
+                </form>
+            </div>
+        </div>
+        <header>
+            <div class="navbar">
+            <ul class="container">
+                <img class="logo" src="https://murg.ee/themes/custom/mrg/logo.svg"/>
+                <div style="display: flex; align-items: center; flex-basis: 100%; flex-grow: 1; flex-shrink: 0;">
+                    <div style="display: flex; margin-right: auto !important;">
+                        <li><a>Meie kool</a></li>
+                        <li><a>Õppetöö</a></li>
+                        <li><a>Vastuvõtt</a></li>
+                        <li><a>Koolielu</a></li>
+                        <li><a>Esindused</a></li>
+                        <li><a>Dokumendid</a></li>
+                        <li><a>Kontakt</a></li>
+                        <li><a>Tule meile!</a></li>
+                    </div>
+                    <button class="navbar-search" onclick="openSearch()">
+                        <span class="navbar-search-icon"/>
+                    </button>
+                    <!-- <img class="search-icon" src="https://img.icons8.com/ios-filled/50/search--v1.png"/> -->
+                    <!-- <input type="text" name="search" value="" placeholder="otsi" style="width: 200px; padding: 0.375rem 0.75rem; border-radius: 0;"> -->
+                </div>
+            </ul>
+            </div>
+        <header>
+    </body>
+</html>
